@@ -40,3 +40,4 @@
 
 Notes:
 - [Generating videos](Generating-Videos)
+- [Evaluating cotan](Evaluating-cotan)
